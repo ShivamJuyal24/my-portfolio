@@ -29,7 +29,7 @@ export default function Home() {
         <Experience />
       </Section>
       <Section title="Open Source Contributions" number="03" id="open-source">
-        <OpenSourceContributions />
+        <OpenSourceContributions preview />
       </Section>
       <HomeProjects />
       <Section title="Skills" number="05" id="skills">

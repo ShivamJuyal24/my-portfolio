@@ -26,7 +26,7 @@ export function HomeProjects() {
       <div className="mt-8 flex justify-center">
         <Link
           href="/projects"
-          className="group inline-flex items-center gap-2 rounded-[var(--radius-small)] border border-border px-4 py-2 text-sm text-text-body hover:border-border-hover hover:bg-surface-hover hover:text-foreground"
+          className="group inline-flex items-center gap-2 rounded-[var(--radius-small)] border border-border px-4 py-2 text-sm text-text-body transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground"
         >
           Show all projects ({projects.length})
           <ArrowRight size={14} aria-hidden="true" className="transition-transform duration-150 group-hover:translate-x-0.5" />
